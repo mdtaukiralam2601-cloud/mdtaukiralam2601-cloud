@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Md Taukir Alam 👋
 
-<!--
-**mdtaukiralam2601-cloud/mdtaukiralam2601-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE student (7th Semester) at Universal Group of Institutions, I.K. Gujral Punjab Technical University, Sahibzada Ajit Singh Nagar.
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 B.Tech in Computer Science and Engineering — Pursuing
+- 💻 Frontend Developer certification — Meander Software Private Limited, Mohali (September 2025, 45 Days)
+- 🌱 Currently learning and building projects
+- 📫 Email: mdtaukiralam2601@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python • SQL • NumPy • Pandas • Git • GitHub
+HTML • CSS • Bootstrap • Tailwind CSS • JavaScript • React
+
+## Project
+### AgriTech Crop Advisory
+A web app for farmers with crop disease advisory, weather-informed spraying advice and yield-loss estimation.
+Live: https://tranquil-queijadas-e31f62.netlify.app/
+
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/md-taukir-alam-2b1373334
+- Email: mdtaukiralam2601@gmail.com
