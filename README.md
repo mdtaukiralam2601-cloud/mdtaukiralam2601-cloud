@@ -3,6 +3,7 @@
 B.Tech CSE student (7th Semester) at Universal Group of Institutions, I.K. Gujral Punjab Technical University, Sahibzada Ajit Singh Nagar.
 
 ## About Me
+- 🤖 Aspiring AI/ML Engineer
 - 🎓 B.Tech in Computer Science and Engineering — Pursuing
 - 💻 Frontend Developer certification — Meander Software Private Limited, Mohali (September 2025, 45 Days)
 - 🌱 Currently learning and building projects
